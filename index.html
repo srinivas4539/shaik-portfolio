@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Mahaboobunnisa Begum | ECE Portfolio</title>
+    <meta name="description" content="Portfolio of Shaik Mahaboobunnisa Begum, Electronics & Communication Engineering student at Andhra Loyola Institute of Engineering and Technology. View ECE projects, skills, and certifications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Faint Circuit Background Decoration -->
+    <div class="circuit-bg-overlay">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" class="circuit-svg">
+            <path d="M100 100 h 200 l 50 50 v 100 l -50 50 h -100" fill="none" class="circuit-path" />
+            <circle cx="100" cy="100" r="4" class="circuit-dot" />
+            <circle cx="200" cy="300" r="4" class="circuit-dot" />
+            <path d="M1200 150 h -150 l -70 70 v 150 l 50 50" fill="none" class="circuit-path" />
+            <circle cx="1200" cy="150" r="4" class="circuit-dot" />
+            <circle cx="1030" cy="420" r="4" class="circuit-dot" />
+            <path d="M150 600 h 100 l 50 -50 v -100 l 30 -30 h 120" fill="none" class="circuit-path" />
+            <circle cx="450" cy="420" r="4" class="circuit-dot" />
+            <path d="M1100 650 h -120 l -40 -40 v -80 h -50" fill="none" class="circuit-path" />
+            <circle cx="890" cy="530" r="4" class="circuit-dot" />
+        </svg>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-initials">SMB</span>
+                <span class="logo-dot"></span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#learning" class="nav-link">Learning</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-greeting animate-fade-in">Welcome to my space</span>
+                    <h1 class="hero-title animate-fade-in">Hi, I'm <br><span class="highlight-text">Shaik Mahaboobunnisa Begum</span></h1>
+                    <p class="hero-subtitle animate-fade-in">Electronics & Communication Engineering Student | Innovator & Problem Solver</p>
+                    <div class="hero-actions animate-fade-in">
+                        <a href="#projects" class="btn btn-primary">View My Projects <i class="fas fa-arrow-right"></i></a>
+                        <a href="resume.html" target="_blank" class="btn btn-secondary"><i class="fas fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper animate-fade-in">
+                    <div class="hero-image-container">
+                        <img src="images/headshot.jpg" alt="Shaik Mahaboobunnisa Begum" class="hero-headshot">
+                        <div class="hero-circle-accent accent-1"></div>
+                        <div class="hero-circle-accent accent-2"></div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down-indicator" aria-label="Scroll down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card bio-card reveal">
+                        <div class="card-icon-header">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Professional Profile</h3>
+                        <p class="bio-text">
+                            Motivated and detail-oriented professional with strong communication and problem-solving skills. Experienced in working in fast-paced environments and committed to delivering high-quality results. Quick learner with the ability to adapt to new challenges and technologies.
+                        </p>
+                    </div>
+                    <div class="about-card education-card reveal">
+                        <div class="card-icon-header">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education</h3>
+                        <div class="education-item">
+                            <span class="edu-duration">Sep 2023 - Present</span>
+                            <h4 class="edu-degree">Bachelor of Technology (B.Tech)</h4>
+                            <p class="edu-field">Electronics & Communication Engineering</p>
+                            <p class="edu-institute">Andhra Loyola Institute of Engineering and Technology</p>
+                            <div class="edu-badge">ALIET • Vijayawada</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack & Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Expertise</span>
+                    <h2 class="section-title">Skills & Languages</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Progress Bars -->
+                    <div class="skills-column reveal">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fab fa-python skill-icon"></i> Python</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-code skill-icon"></i> C Programming</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-progress="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-wrapper">
+                            <div class="skill-info">
+                                <span class="skill-name"><i class="fas fa-vial skill-icon"></i> Selenium Automation</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" data-progress="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Strengths and Languages -->
+                    <div class="skills-column reveal">
+                        <h3>Core Strengths</h3>
+                        <div class="strengths-tags">
+                            <span class="tag"><i class="fas fa-bolt"></i> Fast Learner</span>
+                            <span class="tag"><i class="fas fa-lightbulb"></i> Problem Solving</span>
+                            <span class="tag"><i class="fas fa-users"></i> Collaboration</span>
+                            <span class="tag"><i class="fas fa-bullseye"></i> Detail-Oriented</span>
+                        </div>
+
+                        <h3 class="languages-title">Languages Spoken</h3>
+                        <p class="languages-hint">Click a language tag to see a greeting!</p>
+                        <div class="languages-container">
+                            <div class="language-card" data-lang="english">
+                                <div class="lang-icon-circle"><i class="fas fa-globe-americas"></i></div>
+                                <span class="lang-name">English</span>
+                                <div class="lang-bubble">"Hello, nice to meet you!"</div>
+                            </div>
+                            <div class="language-card" data-lang="urdu">
+                                <div class="lang-icon-circle"><i class="fas fa-comments"></i></div>
+                                <span class="lang-name">Urdu</span>
+                                <div class="lang-bubble">"السلام علیکم! آپ से मिल कर खुशী ہوئی۔"</div>
+                            </div>
+                            <div class="language-card" data-lang="hindi">
+                                <div class="lang-icon-circle"><i class="fas fa-language"></i></div>
+                                <span class="lang-name">Hindi</span>
+                                <div class="lang-bubble">"नमस्ते! आपसे मिलकर बहुत खुशी हुई।"</div>
+                            </div>
+                            <div class="language-card" data-lang="telugu">
+                                <div class="lang-icon-circle"><i class="fas fa-comment-dots"></i></div>
+                                <span class="lang-name">Telugu</span>
+                                <div class="lang-bubble">"నమస్కారం! మిమ్మల్ని కలవడం చాలా సంతోషంగా ఉంది."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I build</span>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project Card 1 (Arduino Line Follower) -->
+                    <div class="project-card reveal">
+                        <div class="project-image-placeholder">
+                            <i class="fas fa-microchip project-bg-icon"></i>
+                            <div class="project-badge">ECE Hardware</div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-header">
+                                <span class="project-date">Academic Project</span>
+                                <h3 class="project-title">Autonomous Arduino-Based Line Follower</h3>
+                            </div>
+                            <p class="project-description">
+                                Designed and developed an autonomous robotic car programmed to detect and follow black tracks on a white background. Utilized IR sensor arrays for path sensing, Arduino Uno as the microcontroller, and an L298N motor driver to control the DC geared motors. Implemented real-time tracking algorithms for speed adjustment and curve correction.
+                            </p>
+                            <div class="project-tech">
+                                <span>Arduino C</span>
+                                <span>IR Sensors</span>
+                                <span>Motor Control</span>
+                                <span>Hardware Design</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-card-primary project-modal-trigger" data-project="line-follower">
+                                    <i class="fas fa-info-circle"></i> Technical Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2 (Community Service Project) -->
+                    <div class="project-card reveal">
+                        <div class="project-image-placeholder community-bg">
+                            <i class="fas fa-hands-helping project-bg-icon"></i>
+                            <div class="project-badge">Social Impact</div>
+                        </div>
+                        <div class="project-details">
+                            <div class="project-header">
+                                <span class="project-date">May 2025 - Jun 2025</span>
+                                <h3 class="project-title">Community Service Project</h3>
+                            </div>
+                            <p class="project-description">
+                                Conducted a structured community-wide field survey to collect, organize, and analyze public responses on civic issues, technological literacy, and education challenges. Employed statistical data representation to identify critical household struggles, and prepared a detailed recommendations report to local welfare coordinators.
+                            </p>
+                            <div class="project-tech">
+                                <span>Field Research</span>
+                                <span>Data Analysis</span>
+                                <span>Public Surveying</span>
+                                <span>Reporting</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-card-primary project-modal-trigger" data-project="community-service">
+                                    <i class="fas fa-file-alt"></i> Findings & Summary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Continuous Learning Section -->
+        <section id="learning" class="learning-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Upskilling & Training</span>
+                    <h2 class="section-title">Continuous Learning</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="learning-grid">
+                    <!-- Workshops -->
+                    <div class="learning-card workshops-card reveal">
+                        <div class="learning-header">
+                            <i class="fas fa-tools learning-icon"></i>
+                            <h3>ECE & Hardware Workshops</h3>
+                        </div>
+                        <ul class="learning-list">
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>Internet of Things (IoT)</h4>
+                                    <p>Hands-on session building network-connected sensor nodes using ESP8266 and cloud dashboard logs.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>VLSI Design Basics</h4>
+                                    <p>Explored ASIC and FPGA hardware architectures and wrote basic circuit blocks in Verilog HDL.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>PCB Design & Layout</h4>
+                                    <p>Learnt schematic creation, component footprint mapping, routing, and fabrication pre-checks in EDA tools.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="learning-card certifications-card reveal">
+                        <div class="learning-header">
+                            <i class="fas fa-certificate learning-icon"></i>
+                            <h3>Software & Tech Certifications</h3>
+                        </div>
+                        <ul class="learning-list">
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>Artificial Intelligence (AI)</h4>
+                                    <p>Overview of machine learning models, search algorithms, neural networks, and applications of modern LLMs.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>Python Fundamentals</h4>
+                                    <p>Foundational programming, data structures, scripting, and OOP concepts in Python.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="list-bullet"></div>
+                                <div class="list-content">
+                                    <h4>Embedded Systems</h4>
+                                    <p>Training in microcontrollers, memory mapped I/O, UART, SPI protocols, and bare-metal programming concepts.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Reach out</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-panel reveal">
+                        <h3>Let's Connect</h3>
+                        <p>Feel free to reach out to me for academic projects, internships, or technical collaborations. I'm always open to discussing new opportunities.</p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span>Email</span>
+                                    <a href="mailto:mahaboobunisaaliet@gmail.com">mahaboobunisaaliet@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel reveal">
+                        <form id="contactForm" class="contact-form">
+                            <!-- Web3Forms Configuration (Get your key from web3forms.com) -->
+                            <input type="hidden" name="access_key" value="e84fd409-f887-4a5f-9b57-f2f7beaf81b6">
+                            <input type="hidden" name="from_name" value="Shaik Begum Portfolio Contact">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Hi Shaik, I would like to talk about..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loader"><i class="fas fa-circle-notch fa-spin"></i></span>
+                            </button>
+                        </form>
+                        <!-- Success Message -->
+                        <div id="formSuccess" class="form-success-card">
+                            <div class="success-icon-circle"><i class="fas fa-check"></i></div>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you, your message has been sent successfully. I will get back to you shortly.</p>
+                            <button class="btn btn-secondary btn-success-reset">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals for Projects -->
+    <div id="projectModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal"><i class="fas fa-times"></i></button>
+            <div id="line-follower-content" class="modal-project-details hidden">
+                <h2>Autonomous Arduino-Based Line Follower</h2>
+                <div class="modal-subtitle">Hardware Project • Technical Details</div>
+                <div class="modal-body">
+                    <h3>Circuit Architecture</h3>
+                    <p>The robot uses an array of 2 or 3 IR (infrared) sensors mounted at the bottom front. These sensors emit infrared light and read the reflected signal to distinguish between the highly reflective white floor and the poorly reflective black tape.</p>
+                    
+                    <div class="component-block">
+                        <h4>Key Components:</h4>
+                        <ul>
+                            <li><strong>Microcontroller:</strong> Arduino Uno R3 (Atmega328P).</li>
+                            <li><strong>Sensors:</strong> TCRT5000 IR sensor modules.</li>
+                            <li><strong>Motor Driver:</strong> L298N Dual H-Bridge module to govern motor direction and speeds via PWM signals.</li>
+                            <li><strong>Actuators:</strong> 2x 150 RPM DC geared motors.</li>
+                            <li><strong>Chassis:</strong> Two-wheel drive chassis with a front castor wheel and 4xAA battery pack.</li>
+                        </ul>
+                    </div>
+
+                    <h3>Firmware & Control Algorithm</h3>
+                    <p>The firmware is written in Arduino C++. The main loop constantly polls the IR sensors and calculates the tracking offset. When the sensors detect an offset, a corrective steering signal is sent:
+                    <ul>
+                        <li>If the left sensor is on black: steer left (slow left motor, speed up right motor).</li>
+                        <li>If the right sensor is on black: steer right (slow right motor, speed up left motor).</li>
+                        <li>If both sensors are on white: move forward (both motors run at baseline speed).</li>
+                    </ul>
+                    PWM (Pulse Width Modulation) is used to achieve smooth steering control instead of sudden on/off states, reducing chassis oscillation.</p>
+                </div>
+            </div>
+            
+            <div id="community-service-content" class="modal-project-details hidden">
+                <h2>Community Service Project</h2>
+                <div class="modal-subtitle">Social Research & Outreach • Findings</div>
+                <div class="modal-body">
+                    <h3>Project Scope & Objectives</h3>
+                    <p>This project was conducted as a mandatory social service program (from May 2025 to June 2025) to bridge the gap between engineering students and local communities. The primary goal was to study socioeconomic factors, technological awareness, and local governance needs.</p>
+                    
+                    <div class="component-block">
+                        <h4>Survey Focus Areas:</h4>
+                        <ul>
+                            <li><strong>Digital Literacy:</strong> Assessing awareness of digital payment portals, basic internet applications, and online state portals.</li>
+                            <li><strong>Civic Infrastructure:</strong> Surveying conditions of public water, waste disposal systems, and street lighting.</li>
+                            <li><strong>Education Demographics:</strong> Capturing educational access levels and computer literacy rates among children.</li>
+                        </ul>
+                    </div>
+
+                    <h3>Outcomes & Accomplishments</h3>
+                    <p>Conducted in-person interviews across multiple families. Documented survey responses into clear statistical datasets. The final reports were consolidated and submitted, highlighting recommendations for basic computing workshops and improvements in sanitation schedules to local community organizers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="brand-text">SMB</span>
+                <p>Electronics & Communication Engineering Student</p>
+            </div>
+            <div class="footer-socials">
+                <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fas fa-code-branch"></i></a>
+                <a href="mailto:mahaboobunisaaliet@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="footer-copy">
+                &copy; 2026 Shaik Mahaboobunnisa Begum. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

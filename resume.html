@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Mahaboobunnisa Begum - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #C88D8D;
+            --dark: #1F242E;
+            --muted: #5A6275;
+            --light-bg: #FAF7F2;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--dark);
+            font-family: var(--font-body);
+            line-height: 1.5;
+            padding: 3rem 1rem;
+        }
+
+        .resume-page {
+            max-width: 800px;
+            background-color: #fff;
+            margin: 0 auto;
+            padding: 4rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border-radius: 8px;
+            position: relative;
+        }
+
+        header {
+            border-bottom: 2px solid var(--light-bg);
+            padding-bottom: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--primary);
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-bottom: 1.2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+
+        .contact-info a {
+            color: var(--muted);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--primary);
+        }
+
+        .contact-info i {
+            color: var(--primary);
+            margin-right: 0.3rem;
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--dark);
+            border-bottom: 1px solid var(--light-bg);
+            padding-bottom: 0.4rem;
+            margin-bottom: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        p.summary-text {
+            font-size: 0.95rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 2rem;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .experience-item:last-child, .education-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.4rem;
+        }
+
+        .item-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        .item-date {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .item-subtitle {
+            font-size: 0.9rem;
+            color: var(--muted);
+            font-weight: 500;
+            margin-bottom: 0.6rem;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-tag {
+            background-color: var(--light-bg);
+            color: var(--dark);
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .bullet-list {
+            list-style: none;
+        }
+
+        .bullet-list li {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .bullet-list li::before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        /* FAB Controls */
+        .controls {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            display: flex;
+            gap: 1rem;
+            z-index: 100;
+        }
+
+        .control-btn {
+            background-color: var(--primary);
+            color: #fff;
+            border: none;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(200, 141, 141, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .control-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(200, 141, 141, 0.6);
+            background-color: #b57575;
+        }
+
+        .control-btn-secondary {
+            background-color: var(--dark);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .control-btn-secondary:hover {
+            background-color: #333;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Print Media Styles */
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+
+            .resume-page {
+                box-shadow: none;
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .controls {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1.5rem 0.5rem;
+            }
+            .resume-page {
+                padding: 2rem;
+            }
+            .grid-2col {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-page">
+        <!-- Header -->
+        <header>
+            <h1>Shaik Mahaboobunnisa Begum</h1>
+            <div class="subtitle">Electronics & Communication Engineering Student</div>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i><a href="mailto:mahaboobunisaaliet@gmail.com">mahaboobunisaaliet@gmail.com</a></span>
+            </div>
+        </header>
+
+        <!-- Summary -->
+        <section>
+            <h2>Summary</h2>
+            <p class="summary-text">
+                Motivated and detail-oriented professional with strong communication and problem-solving skills. Experienced in working in fast-paced environments and committed to delivering high-quality results. Quick learner with the ability to adapt to new challenges and technologies.
+            </p>
+        </section>
+
+        <!-- Main Grid -->
+        <div class="grid-2col">
+            <!-- Left Column: Education & Projects -->
+            <div class="col-left">
+                <!-- Education -->
+                <section>
+                    <h2>Education</h2>
+                    <div class="education-item">
+                        <div class="item-header">
+                            <div class="item-title">Bachelor of Technology (B.Tech)</div>
+                            <div class="item-date">Sep 2023 - Present</div>
+                        </div>
+                        <div class="item-subtitle">Electronics & Communication Engineering</div>
+                        <p class="item-desc">Andhra Loyola Institute of Engineering and Technology, Vijayawada</p>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section>
+                    <h2>Projects</h2>
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <div class="item-title">Autonomous Arduino-Based Line Follower</div>
+                            <div class="item-date">Academic</div>
+                        </div>
+                        <p class="item-desc">
+                            Designed and programmed a robotic car using Arduino Uno, TCRT5000 IR sensor modules, and an L298N motor driver to trace black lines on a white background. Handled calibration of sensors and motor speed controls using PWM signals.
+                        </p>
+                    </div>
+                    
+                    <div class="experience-item">
+                        <div class="item-header">
+                            <div class="item-title">Community Service Project</div>
+                            <div class="item-date">May 2025 - Jun 2025</div>
+                        </div>
+                        <p class="item-desc">
+                            Conducted surveys among local households to identify socio-economic, educational, and technological issues. Consolidated results into reports and proposed structural recommendations to community welfare teams.
+                        </p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Skills & Upskilling -->
+            <div class="col-right">
+                <!-- Technical Skills -->
+                <section>
+                    <h2>Technical Skills</h2>
+                    <div class="skills-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C Programming</span>
+                        <span class="skill-tag">Selenium</span>
+                        <span class="skill-tag">Microcontrollers</span>
+                        <span class="skill-tag">Hardware Design</span>
+                    </div>
+                    
+                    <h2>Core Strengths</h2>
+                    <div class="skills-list">
+                        <span class="skill-tag">Fast Learner</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Collaboration</span>
+                        <span class="skill-tag">Detail Oriented</span>
+                    </div>
+                    
+                    <h2>Languages</h2>
+                    <div class="skills-list">
+                        <span class="skill-tag">English</span>
+                        <span class="skill-tag">Urdu</span>
+                        <span class="skill-tag">Hindi</span>
+                        <span class="skill-tag">Telugu</span>
+                    </div>
+                </section>
+
+                <!-- Continuous Learning -->
+                <section>
+                    <h2>Workshops</h2>
+                    <ul class="bullet-list">
+                        <li>Internet of Things (IoT)</li>
+                        <li>VLSI Design Basics</li>
+                        <li>PCB Design & Layout</li>
+                    </ul>
+                </section>
+                
+                <section>
+                    <h2>Certifications</h2>
+                    <ul class="bullet-list">
+                        <li>Artificial Intelligence</li>
+                        <li>Python Fundamentals</li>
+                        <li>Embedded Systems</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- Controls Floating Panel -->
+    <div class="controls">
+        <a href="index.html" class="control-btn control-btn-secondary" title="Back to Portfolio">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+        <button onclick="window.print()" class="control-btn" title="Print Resume / Save PDF">
+            <i class="fas fa-print"></i>
+        </button>
+    </div>
+
+</body>
+</html>
